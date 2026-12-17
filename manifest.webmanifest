@@ -1,0 +1,10 @@
+{
+  "name": "Voice Recorder & Reverse Player",
+  "short_name": "Voice Reverse",
+  "description": "Record your voice and play it normally or backwards.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#172554"
+}
